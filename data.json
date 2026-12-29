@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29 21:32",
-  "totalPeople": 85,
-  "totalSongs": 1279,
+  "updatedAt": "2026-12-30 02:37",
+  "totalPeople": 86,
+  "totalSongs": 1287,
   "totalMv": 13,
   "fans": [
     {
@@ -45,12 +45,12 @@
       "mv": 0
     },
     {
-      "name": "217",
-      "n": 26,
+      "name": "reputation",
+      "n": 27,
       "mv": 0
     },
     {
-      "name": "reputation",
+      "name": "217",
       "n": 26,
       "mv": 0
     },
@@ -211,6 +211,11 @@
     },
     {
       "name": "铭铭",
+      "n": 7,
+      "mv": 0
+    },
+    {
+      "name": "世界",
       "n": 7,
       "mv": 0
     },
